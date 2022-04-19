@@ -3,7 +3,7 @@ Alvaro Posadas
 #Encabezado
 
 
-###TABLA
+##TABLA
 
 | Primer encabezado | Segundo encabezado |
 | ------------- | ------------- |
