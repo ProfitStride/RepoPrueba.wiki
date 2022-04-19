@@ -5,6 +5,7 @@ Alvaro Posadas
 
 
 
-| Cabecera | Columna | Columna 2|
-| -------- | ------- | -------- |
-| Celda 1  | Celda 2 | Celda 3  |
+| Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
